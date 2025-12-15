@@ -1,0 +1,251 @@
+.root {
+	display: flex;
+	height: 100vh;
+	background: #f8fafc;
+	font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+.sidebar {
+	background: #0f172a;
+	color: #fff;
+	display: flex;
+	flex-direction: column;
+	transition: all .3s;
+}
+
+.sidebarCollapsed {
+	width: 5rem;
+}
+
+.sidebarExpanded {
+	width: 16rem;
+}
+
+.sidebarHeader {
+	padding: 1.5rem;
+	border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+}
+
+.nav {
+	flex: 1;
+	padding: 1rem;
+	display: flex;
+	flex-direction: column;
+	gap: 0.5rem;
+}
+
+.signout {
+	padding: 1rem;
+	border-top: 1px solid rgba(255, 255, 255, 0.03);
+}
+
+.main {
+	flex: 1;
+	overflow-y: auto;
+}
+
+.header {
+	background: #fff;
+	box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+	padding: 1rem 2rem;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	position: sticky;
+	top: 0;
+	z-index: 10;
+}
+
+.content {
+	padding: 2rem;
+}
+
+.title {
+	font-size: 1.125rem;
+	font-weight: 700;
+	letter-spacing: 0.02em;
+}
+
+.monoInitial {
+	margin: 0 auto;
+	font-weight: 700;
+	font-size: 1.125rem;
+}
+
+.navItem {
+	display: flex;
+	align-items: center;
+	gap: 0.75rem;
+	padding: 0.5rem 1rem;
+	border-radius: 0.5rem;
+	color: #9ca3af;
+	text-decoration: none;
+	transition: all 0.2s ease;
+	background: transparent;
+}
+
+.navItem:hover {
+	background: rgba(255, 255, 255, 0.05);
+	color: #d1d5db;
+}
+
+.navItemActive {
+	display: flex;
+	align-items: center;
+	gap: 0.75rem;
+	padding: 0.5rem 1rem;
+	border-radius: 0.5rem;
+	background: #059669 !important;
+	color: #fff !important;
+	text-decoration: none;
+}
+
+.navLabel {
+	font-weight: 500;
+}
+
+.icon {
+	color: inherit;
+}
+
+.signoutBtn {
+	display: flex;
+	align-items: center;
+	gap: 0.75rem;
+	padding: 0.5rem 1rem;
+	width: 100%;
+	border-radius: 0.5rem;
+	color: #9ca3af;
+	background: transparent;
+	border: none;
+	cursor: pointer;
+}
+
+.centered {
+	justify-content: center;
+}
+
+.headerLeft {
+	display: flex;
+	align-items: center;
+	gap: 1rem;
+}
+
+.menuBtn {
+	color: #6b7280;
+	background: transparent;
+	border: none;
+	cursor: pointer;
+}
+
+.pageTitle {
+	font-size: 1rem;
+	font-weight: 600;
+	color: #111827;
+}
+
+.userArea {
+	display: flex;
+	align-items: center;
+	gap: 1rem;
+}
+
+.userText {
+	text-align: right;
+}
+
+.userName {
+	font-size: 0.875rem;
+	font-weight: 600;
+	color: #111827;
+}
+
+.userDept {
+	font-size: 0.75rem;
+	color: #6b7280;
+}
+
+.avatar {
+	height: 2.5rem;
+	width: 2.5rem;
+	border-radius: 9999px;
+	background: #ecfdf5;
+	color: #065f46;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	font-weight: 700;
+	border: 2px solid #fff;
+	box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
+}
+
+/* Dropdown Menu Styles */
+.dropdownContainer {
+	display: flex;
+	flex-direction: column;
+}
+
+.dropdownContainer .navItem,
+.dropdownContainer .navItemActive {
+	width: 100%;
+	border: none;
+	cursor: pointer;
+	justify-content: space-between;
+	font-size: 1rem;
+	font-family: inherit;
+}
+
+.chevron {
+	margin-left: auto;
+	transition: transform 0.2s ease;
+}
+
+.dropdownMenu {
+	display: flex;
+	flex-direction: column;
+	gap: 0.25rem;
+	margin-top: 0.25rem;
+	padding-left: 1rem;
+	animation: slideDown 0.2s ease;
+}
+
+@keyframes slideDown {
+	from {
+		opacity: 0;
+		transform: translateY(-10px);
+	}
+
+	to {
+		opacity: 1;
+		transform: translateY(0);
+	}
+}
+
+.subItem {
+	display: block;
+	padding: 0.5rem 1rem;
+	border-radius: 0.5rem;
+	color: #9ca3af;
+	text-decoration: none;
+	font-size: 0.875rem;
+	transition: all 0.2s ease;
+	border-left: 2px solid transparent;
+}
+
+.subItem:hover {
+	background: rgba(255, 255, 255, 0.05);
+	color: #d1d5db;
+	border-left-color: #059669;
+}
+
+.subItemActive {
+	display: block;
+	padding: 0.5rem 1rem;
+	border-radius: 0.5rem;
+	background: rgba(5, 150, 105, 0.2);
+	color: #10b981;
+	text-decoration: none;
+	font-size: 0.875rem;
+	font-weight: 500;
+	border-left: 2px solid #059669;
+}
